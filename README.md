@@ -233,23 +233,7 @@ print(f"Confidence: {confidence:.1%}")
 print(f"Summary:\n{summary}")
 ```
 
-## Project Structure
 
-```
-/rag_tot_project/
-├── main.py                      # Entry point
-├── retriever.py                 # Document retrieval
-├── tot_reasoner.py              # Tree of Thoughts (core)
-├── prompts.py                   # All prompts
-├── config.py                    # Configuration
-├── data/
-│   ├── documents/               # Knowledge base
-│   │   ├── quantum_computing.txt
-│   │   ├── machine_learning.txt
-│   │   └── nlp.txt
-│   └── vector_db/              # Persisted embeddings
-└── README.md                    # This file
-```
 
 ## Key Design Decisions
 
@@ -274,71 +258,11 @@ print(f"Summary:\n{summary}")
 - Prompts separated for easy modification
 - Configuration centralized
 
-## Limitations and Future Improvements
-
-### Current Limitations
-1. **Latency**: Multiple LLM calls and retrievals can be slow
-   - *Solution*: Batch processing, caching, parallel evaluation
-
-2. **Cost**: Multiple evaluations increase API costs
-   - *Solution*: Local evaluation models, pruning strategies
-
-3. **Evaluation Metrics**: Scoring based only on LLM evaluation
-   - *Solution*: Multiple evaluators, human-in-the-loop validation
-
-4. **Thought Generation**: Limited by LLM's prompt following
-   - *Solution*: Structured generation, diverse prompt templates
-
-5. **Context Window**: Limited by model's max token length
-   - *Solution*: Hierarchical summarization, retrieval refinement
-
-### Future Enhancements
-- **Ensemble Evaluation**: Use multiple models to evaluate thoughts
-- **Learning from Feedback**: Adapt reasoning based on user feedback
-- **Domain-Specific Models**: Fine-tune on specialized domains
-- **Hybrid Retrieval**: Combine semantic and keyword-based search
-- **Structured Reasoning**: Incorporate formal logic and constraint satisfaction
-- **Multi-Modal**: Extend to images, tables, structured data
-- **Reasoning Visualization**: Interactive exploration of reasoning paths
-- **Uncertainty Quantification**: Explicit probability estimates
-- **Continual Learning**: Update knowledge base from conversations
-- **Multi-Turn Dialogue**: Memory and context across multiple turns
-
-## Example Usage
-
-```
-Your question: What is the relationship between attention mechanisms and transformers in NLP?
-
-[Processing with Tree of Thoughts reasoning...]
-
-════════════════════════════════════════════════════════════════
-                      FINAL ANSWER
-════════════════════════════════════════════════════════════════
-
-Attention mechanisms are the core innovation that enables transformers. 
-Transformers use multiple attention heads to allow different parts of the 
-model to focus on different aspects of the input. This enables parallel 
-processing across sequence positions, making transformers more efficient 
-than RNNs while capturing long-range dependencies effectively.
-
-Confidence: ██████████░░░░░░░░░░░░░░░░░░ (76.0%)
-
-Reasoning Approach:
-The system explored 3 distinct reasoning paths. The highest-scoring path 
-(Score: 7.6/10) focused on the architectural relationship between attention 
-and transformers...
-```
-
+  
+---
 ## References
 
 - Yao, S., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models"
 - Lewis, P., et al. (2020). "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
 - Vaswani, A., et al. (2017). "Attention is All You Need" (Transformers)
 
-## License
-
-This project is provided as-is for research and educational purposes.
-
-## Contact
-
-For questions or improvements, feel free to extend and modify the code.
