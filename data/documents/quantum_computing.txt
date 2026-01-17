@@ -1,0 +1,27 @@
+Quantum Computing Fundamentals
+
+Quantum computing represents a fundamental shift in how we process information. Unlike classical computers that use bits (0 or 1), quantum computers use quantum bits, or qubits. These qubits can exist in a superposition of states, meaning they can be both 0 and 1 simultaneously until measured.
+
+Superposition and Entanglement
+
+Superposition allows quantum computers to explore multiple solutions simultaneously. This is coupled with entanglement, a quantum phenomenon where two qubits become correlated such that the state of one instantly influences the state of the other, regardless of distance. These properties enable quantum computers to solve certain problems exponentially faster than classical computers.
+
+Quantum Gates and Circuits
+
+Quantum computation involves applying quantum gates to qubits, similar to how classical logic gates work in traditional computers. Common quantum gates include the Hadamard gate, Pauli gates (X, Y, Z), and controlled-NOT (CNOT) gates. These gates manipulate the quantum states of qubits to perform calculations.
+
+Quantum Algorithms
+
+Several quantum algorithms have been developed that demonstrate quantum advantage. Shor's algorithm can factor large numbers exponentially faster than the best known classical algorithms, which has significant implications for cryptography. Grover's algorithm provides quadratic speedup for unstructured search problems.
+
+Quantum Error Correction
+
+One of the major challenges in quantum computing is quantum decoherence, where qubits lose their quantum properties due to environmental interactions. Quantum error correction uses multiple physical qubits to encode logical qubits, allowing detection and correction of errors while preserving quantum information.
+
+Current Quantum Hardware
+
+Today's quantum computers are mostly in the NISQ era: Noisy Intermediate-Scale Quantum. Systems like IBM's quantum computers, Google's Sycamore, and Rigetti's systems have 50-100+ qubits but are limited by high error rates. Google claimed quantum supremacy in 2019, performing a calculation that would be intractable for classical computers.
+
+Applications and Future
+
+Quantum computing promises revolutionary applications in drug discovery, materials science, optimization problems, and machine learning. However, practical quantum computers require thousands of error-corrected qubits. Current research focuses on scaling up qubit counts while reducing error rates.

@@ -1,0 +1,35 @@
+Natural Language Processing (NLP) Overview
+
+Natural Language Processing is a branch of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language in a meaningful and useful way. NLP combines computational linguistics with machine learning to bridge the gap between human communication and machine understanding.
+
+Foundational Techniques
+
+Early NLP relied on rule-based systems and hand-crafted features. Tokenization breaks text into words or sentences. Part-of-speech tagging identifies grammatical roles of words. Named entity recognition identifies people, organizations, and locations in text. These foundational tasks remain important for many NLP pipelines.
+
+Word Embeddings
+
+Word embeddings represent words as dense vectors in a continuous space, where similar words have similar vectors. Word2Vec, GloVe, and FastText are popular embedding techniques. These embeddings capture semantic relationships: the vector difference between "king" and "man" is similar to the difference between "queen" and "woman."
+
+Language Models and Next Token Prediction
+
+Modern NLP is dominated by language models that predict the next token given preceding tokens. These models learn to generate coherent and contextually appropriate text. Larger models trained on more data demonstrate improved performance and emergent capabilities, including reasoning and multi-step problem solving.
+
+Attention and Transformers
+
+The transformer architecture, introduced in 2017, revolutionized NLP through the attention mechanism. Attention allows models to focus on relevant parts of input while processing each token. Transformers can be scaled to billions of parameters and trained on massive datasets, enabling models like BERT and GPT that achieve strong performance across diverse NLP tasks.
+
+Pre-training and Fine-tuning Paradigm
+
+The modern NLP paradigm involves pre-training large models on massive unlabeled text corpora, then fine-tuning them on specific downstream tasks. Pre-training learns general linguistic knowledge, while fine-tuning adapts this knowledge for particular applications.
+
+Common NLP Tasks
+
+Text classification categorizes documents into predefined categories. Machine translation converts text from one language to another. Question answering systems retrieve or generate answers to user questions. Summarization condenses long documents into concise summaries while preserving key information. Sentiment analysis determines the emotional tone of text.
+
+Challenges and Limitations
+
+NLP systems struggle with ambiguity, sarcasm, cultural context, and rare phenomena. They may exhibit bias from training data, generate hallucinated information, and have difficulty with long-range reasoning. Interpretability remains a challenge: understanding why models make specific predictions is non-trivial.
+
+Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) combines language models with information retrieval to ground model outputs in factual knowledge. Rather than relying solely on knowledge in model parameters, RAG retrieves relevant documents before generating responses, reducing hallucination and improving factual accuracy.
