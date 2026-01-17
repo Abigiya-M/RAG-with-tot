@@ -12,7 +12,6 @@ This project demonstrates how to implement **transparent, multi-path reasoning**
 - **Multi-Path Exploration**: Generates N independent reasoning candidates, evaluates each, and selects the best
 - **Deep Research**: Iteratively retrieves additional evidence to strengthen the best reasoning path
 - **Grounded Answers**: Final answers are grounded in retrieved evidence with explicit confidence scores
-- **Production-Ready**: Clean, modular architecture suitable for extension and deployment
 
 ## What is RAG?
 
@@ -93,7 +92,7 @@ All system prompts organized by reasoning stage:
 ```
 /data
   /documents/           # Knowledge base (text files)
-  /vector_db/          # Persisted embeddings (optional)
+  /vector_db/          # Persisted embeddings 
 ```
 
 ## Reasoning Pipeline
@@ -157,17 +156,6 @@ Deep Research achieves iterative reasoning through:
 6. **Iteration**: Repeat if score improves and depth limit not reached
 
 This creates a **feedback loop** where reasoning quality guides further information retrieval.
-
-## Why This Differs from Chain-of-Thought
-
-| Aspect | Chain-of-Thought | Tree of Thoughts |
-|--------|-----------------|-----------------|
-| **Reasoning Paths** | Single linear path | Multiple parallel paths |
-| **Exploration** | Fixed sequence | Adaptive exploration |
-| **Quality Assessment** | Implicit in prompt | Explicit evaluation function |
-| **Error Handling** | No recovery | Can prune weak paths |
-| **Information Gaps** | Not explicitly addressed | Explicitly identified and addressed |
-| **Reasoning Trace** | Hidden in model | Visible in code |
 
 ## Configuration
 
@@ -264,5 +252,4 @@ print(f"Summary:\n{summary}")
 
 - Yao, S., et al. (2023). "Tree of Thoughts: Deliberate Problem Solving with Large Language Models"
 - Lewis, P., et al. (2020). "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
-- Vaswani, A., et al. (2017). "Attention is All You Need" (Transformers)
 
